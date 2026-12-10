@@ -9,9 +9,9 @@
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1600&color=C2F75C&center=true&vCenter=true&width=640&lines=I+run+Kubernetes+in+production+on+Google+Cloud;Portfolio%3A+100%25+up+over+30+days%2C+51+deploys+in+30+days;I+benchmark+LLM+agents+on+A100+GPUs;Just+merged%3A+hyscale-lab%2FARIES%2392;Open+an+issue+titled+ask%3A+%E2%80%A6+and+my+site+replies" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1600&color=3F6212&center=true&vCenter=true&width=640&lines=I+run+Kubernetes+in+production+on+Google+Cloud;Portfolio%3A+100%25+up+over+30+days%2C+51+deploys+in+30+days;I+benchmark+LLM+agents+on+A100+GPUs;Just+merged%3A+hyscale-lab%2FARIES%2392;Open+an+issue+titled+ask%3A+%E2%80%A6+and+my+site+replies" />
-  <img alt="I run Kubernetes in production on Google Cloud. Portfolio: 100% up over 30 days, 51 deploys in 30 days. I benchmark LLM agents on A100 GPUs. Just merged: hyscale-lab/ARIES#92. Open an issue titled ask: … and my site replies." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1600&color=3F6212&center=true&vCenter=true&width=640&lines=I+run+Kubernetes+in+production+on+Google+Cloud;Portfolio%3A+100%25+up+over+30+days%2C+51+deploys+in+30+days;I+benchmark+LLM+agents+on+A100+GPUs;Just+merged%3A+hyscale-lab%2FARIES%2392;Open+an+issue+titled+ask%3A+%E2%80%A6+and+my+site+replies" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1600&color=C2F75C&center=true&vCenter=true&width=640&lines=I+run+Kubernetes+in+production+on+Google+Cloud;Portfolio%3A+100%25+up+over+30+days%2C+51+deploys+in+30+days;I+benchmark+LLM+agents+on+A100+GPUs;Just+merged%3A+hyscale-lab%2FARIES%2396;Open+an+issue+titled+ask%3A+%E2%80%A6+and+my+site+replies" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1600&color=3F6212&center=true&vCenter=true&width=640&lines=I+run+Kubernetes+in+production+on+Google+Cloud;Portfolio%3A+100%25+up+over+30+days%2C+51+deploys+in+30+days;I+benchmark+LLM+agents+on+A100+GPUs;Just+merged%3A+hyscale-lab%2FARIES%2396;Open+an+issue+titled+ask%3A+%E2%80%A6+and+my+site+replies" />
+  <img alt="I run Kubernetes in production on Google Cloud. Portfolio: 100% up over 30 days, 51 deploys in 30 days. I benchmark LLM agents on A100 GPUs. Just merged: hyscale-lab/ARIES#96. Open an issue titled ask: … and my site replies." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1600&color=3F6212&center=true&vCenter=true&width=640&lines=I+run+Kubernetes+in+production+on+Google+Cloud;Portfolio%3A+100%25+up+over+30+days%2C+51+deploys+in+30+days;I+benchmark+LLM+agents+on+A100+GPUs;Just+merged%3A+hyscale-lab%2FARIES%2396;Open+an+issue+titled+ask%3A+%E2%80%A6+and+my+site+replies" />
 </picture>
 
 DevOps intern at Primustech · Computer Science at NTU, graduating June 2027 · [ICCV 2025 co-author](https://portfolio-emsghin2iq-as.a.run.app/research)<br>
@@ -135,16 +135,15 @@ Blameless write-ups of what went wrong while I built and ran my portfolio: timel
 <!-- open-prs:start -->
 - **[hyscale-lab/ARIES#108](https://github.com/hyscale-lab/ARIES/pull/108)** feat(apptainer): run each task in a network namespace of its own <sub>opened 2026-11-18</sub>
 - **[hyscale-lab/ARIES#104](https://github.com/hyscale-lab/ARIES/pull/104)** feat: add aries cleanup for what a crashed run left <sub>opened 2026-11-11</sub>
-- **[hyscale-lab/ARIES#96](https://github.com/hyscale-lab/ARIES/pull/96)** feat: portable plugins (skills and MCP servers) for OpenClaw and Hermes <sub>opened 2026-11-02</sub>
 <!-- open-prs:end -->
 
 ### Merged
 
 <!-- merged-prs:start -->
-- **[hyscale-lab/ARIES](https://github.com/hyscale-lab/ARIES)**: 4 merged
+- **[hyscale-lab/ARIES](https://github.com/hyscale-lab/ARIES)**: 5 merged
+  - [#96](https://github.com/hyscale-lab/ARIES/pull/96) feat: portable plugins (skills and MCP servers) for OpenClaw and Hermes <sub>merged 2026-12-10</sub>
   - [#92](https://github.com/hyscale-lab/ARIES/pull/92) Add an Apptainer deployment backend <sub>merged 2026-11-10</sub>
   - [#55](https://github.com/hyscale-lab/ARIES/pull/55) feat(benchmark): add the Toolathlon adapter <sub>merged 2026-10-12</sub>
-  - [#61](https://github.com/hyscale-lab/ARIES/pull/61) fix: wait for a Docker exec that has not started yet <sub>merged 2026-10-01</sub>
 - **[whupdido/mdp](https://github.com/whupdido/mdp)**: 21 merged
   - [#44](https://github.com/whupdido/mdp/pull/44) Task 2: keep board telemetry out of Status; say when the board will look again <sub>merged 2026-10-13</sub>
   - [#43](https://github.com/whupdido/mdp/pull/43) Use the firmware's 07-Oct turn radii in the Android README and animation <sub>merged 2026-10-11</sub>
